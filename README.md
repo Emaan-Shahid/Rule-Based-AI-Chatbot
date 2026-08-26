@@ -63,7 +63,7 @@ Rule-Based-AI-Chatbot/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YourUsername/Rule-Based-AI-Chatbot.git
+git clone https://github.com/Emaan-Shahid/Rule-Based-AI-Chatbot.git
 ```
 
 ### Navigate into the folder
